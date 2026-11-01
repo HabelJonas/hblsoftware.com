@@ -2,67 +2,532 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ourli</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ourli · Groceries, pantry, chores and family calendar, end-to-end encrypted</title>
     <meta name="description" content="Ourli: groceries, pantry, chores and family calendar in one end-to-end encrypted app.">
+    <link rel="canonical" href="https://hblsoftware.com/ourli/">
+    <meta name="theme-color" content="#006857">
+    <link rel="icon" href="../assets/img/ourli/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/img/ourli/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HBL Software">
+    <meta property="og:title" content="Ourli · Our life, organized.">
+    <meta property="og:description" content="Groceries, pantry, chores and a family calendar in one end-to-end encrypted app, synced in real time with everyone you live with.">
+    <meta property="og:url" content="https://hblsoftware.com/ourli/">
+    <meta property="og:image" content="https://hblsoftware.com/assets/img/ourli/og.png">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:image:alt" content="Ourli: Our life, organized. End-to-end encrypted.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="../assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../assets/site.css">
+    <script>document.documentElement.classList.add("js")</script>
+    <script src="../assets/site.js" defer></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Ourli",
+        "description": "Groceries, pantry, chores and a family calendar in one end-to-end encrypted app.",
+        "url": "https://hblsoftware.com/ourli/",
+        "image": "https://hblsoftware.com/assets/img/ourli/og.png",
+        "operatingSystem": "Android",
+        "applicationCategory": "LifestyleApplication",
+        "inLanguage": ["en", "de"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "publisher": { "@type": "Organization", "name": "HBL Software", "url": "https://hblsoftware.com/" }
+    }
+    </script>
 </head>
 <body>
 
-    <p class="site"><a href="../">HBL Software</a></p>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <p class="lang"><a href="#en">English</a> · <a href="#de">Deutsch</a></p>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-group">
+                <a class="brand" href="../" aria-label="HBL Software home">
+                    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="m-bg" width="64" height="64" rx="15"/><rect class="m-fg" x="15" y="15" width="14" height="14" rx="4"/><circle class="m-dot" cx="42" cy="22" r="7"/><rect class="m-fg" x="15" y="35" width="14" height="14" rx="4"/><rect class="m-fg" x="35" y="35" width="14" height="14" rx="4"/></svg>
+                    <span class="brand-text"><strong>HBL</strong> Software</span>
+                </a>
+                <span class="brand-sep" aria-hidden="true">/</span>
+                <a class="sub-brand" href="./"><img src="../assets/img/ourli/icon.svg" width="26" height="26" alt="">Ourli</a>
+            </div>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <svg class="i i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <svg class="i i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+            <nav id="site-nav" class="nav" aria-label="Ourli">
+                <a href="#features">Features</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="help/">Help</a>
+                <a href="#de" lang="de">Deutsch</a>
+                <a class="btn btn-primary btn-sm" href="mailto:support@hblsoftware.com?subject=Ourli">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-    <section id="en" lang="en">
-        <h1>Ourli – our life, organized.</h1>
+    <main id="main">
+        <div id="en">
 
-        <p>Ourli brings your household together in one shared, private space: shopping lists, pantry, chores and a family calendar, synced in real time between everyone you live with. Everything you add is encrypted on your phone before it is synced, so only you and the members of your household can read it. Not even we can.</p>
+            <!-- Hero -->
+            <section class="ourli-hero">
+                <div class="container ourli-hero-grid">
+                    <div class="ourli-hero-text">
+                        <div class="app-mark">
+                            <img src="../assets/img/ourli/icon.svg" width="56" height="56" alt="">
+                            <span class="e2ee-badge">
+                                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                                End-to-end encrypted
+                            </span>
+                        </div>
+                        <h1>Ourli – our life, <em>organized.</em></h1>
+                        <p class="lead">Ourli brings your household together in one shared, private space: shopping lists, pantry, chores and a family calendar, synced in real time between everyone you live with.</p>
+                        <div class="hero-actions">
+                            <span class="store-badge is-soon" role="img" aria-label="Coming soon to Google Play">
+                                <svg class="i-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.9v16.2a1 1 0 0 0 1.52.85l13.1-8.1a1 1 0 0 0 0-1.7L8.02 3.05A1 1 0 0 0 6.5 3.9z"/></svg>
+                                <span><small>Coming soon to</small><strong>Google Play</strong></span>
+                            </span>
+                            <!-- When Ourli is live on Google Play, replace the badge above with:
+                            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hblsoftware.ourli">
+                                <svg class="i-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.9v16.2a1 1 0 0 0 1.52.85l13.1-8.1a1 1 0 0 0 0-1.7L8.02 3.05A1 1 0 0 0 6.5 3.9z"/></svg>
+                                <span><small>Get it on</small><strong>Google Play</strong></span>
+                            </a>
+                            -->
+                            <a class="btn btn-outline-light btn-lg" href="mailto:support@hblsoftware.com?subject=Notify%20me%20when%20Ourli%20launches">
+                                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 8 2.5 8h-17S6 15 6 9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
+                                Notify me at launch
+                            </a>
+                        </div>
+                        <ul class="hero-meta">
+                            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free for one person</li>
+                            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No ads, no tracking</li>
+                            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Works offline</li>
+                        </ul>
+                    </div>
 
-        <ul>
-            <li>Shared shopping lists with smart quick add</li>
-            <li>A pantry with barcode and best-before date scanning and expiry alerts</li>
-            <li>Recurring chores and tasks you can assign to each other</li>
-            <li>A family calendar with a color for each member</li>
-            <li>Works offline, with no ads and no tracking</li>
-        </ul>
+                    <div class="ourli-hero-visual" aria-hidden="true">
+                        <img class="phone back" src="../assets/img/ourli/shopping.webp" width="720" height="1575" alt="" decoding="async">
+                        <img class="phone front" src="../assets/img/ourli/home.webp" width="720" height="1575" alt="" fetchpriority="high" decoding="async">
+                        <div class="mini-card mc-pantry">
+                            <span class="mc-label">Fridge</span>
+                            <strong>Greek yogurt</strong>
+                            <small>500 g · Dairy &amp; Eggs</small>
+                            <span class="mc-tag">Expires in 2 days</span>
+                        </div>
+                        <div class="mini-card mc-event">
+                            <span class="mc-date"><b>THU</b><span>12</span></span>
+                            <span><strong>Swimming lesson</strong><small>5:00 PM · City pool</small></span>
+                        </div>
+                    </div>
+                </div>
+                <svg class="bottom-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,48 C320,8 640,88 960,48 C1160,24 1320,30 1440,40 L1440,80 L0,80 Z"/></svg>
+            </section>
 
-        <p>Ourli is free for one person. To share a household, the owner subscribes to Ourli Family.</p>
+            <div class="container">
+                <nav class="highlights" aria-label="Features">
+                    <a class="highlight tone-peach" href="#shopping">
+                        <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.6l2.4 11.6a1.6 1.6 0 0 0 1.6 1.3h8.5a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span>
+                        <span><strong>Shopping lists</strong><small>Shared in real time</small></span>
+                    </a>
+                    <a class="highlight tone-green" href="#pantry">
+                        <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M5 10h14"/><path d="M9 5.5v1.5"/><path d="M9 13v3"/></svg></span>
+                        <span><strong>Pantry</strong><small>Scanning &amp; expiry alerts</small></span>
+                    </a>
+                    <a class="highlight tone-lavender" href="#tasks">
+                        <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                        <span><strong>Chores &amp; tasks</strong><small>Assigned and recurring</small></span>
+                    </a>
+                    <a class="highlight tone-blue" href="#calendar">
+                        <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span>
+                        <span><strong>Family calendar</strong><small>A color for everyone</small></span>
+                    </a>
+                </nav>
+            </div>
 
-        <ul class="links">
-            <li><a href="help/">Help</a></li>
-            <li><a href="privacy/">Privacy Policy</a></li>
-            <li><a href="terms/">Terms of Use</a></li>
-            <li><a href="delete-account/">Delete your account</a></li>
-        </ul>
-    </section>
+            <!-- Features -->
+            <section id="features" class="section">
+                <div class="container">
+                    <div class="section-head center reveal">
+                        <span class="eyebrow"><span class="dot"></span>Features</span>
+                        <h2>Everything your household needs. Nothing it doesn't.</h2>
+                        <p>Whether you live alone, as a couple, with roommates or as a family, Ourli keeps everyone on the same page without giving your family's life away.</p>
+                    </div>
 
-    <hr>
+                    <article id="shopping" class="feature-row tone-peach reveal">
+                        <div class="feature-media">
+                            <img src="../assets/img/ourli/shopping.webp" width="720" height="1575" alt="Ourli shopping list with items grouped by category and a shared basket progress bar" loading="lazy" decoding="async">
+                        </div>
+                        <div class="feature-text">
+                            <span class="eyebrow"><span class="dot"></span>Shopping</span>
+                            <h3>Shopping lists that keep up.</h3>
+                            <p>Everyone sees what's needed and what's already in the basket, the moment it changes.</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Multiple shared lists, e.g. weekly groceries, hardware store or party supplies</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Smart quick add: type "Apples 1kg" or "2 Milk" and Ourli fills in quantity and category</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Check off items in real time and see who added or bought what</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Move bought items straight into your pantry</li>
+                            </ul>
+                        </div>
+                    </article>
 
-    <section id="de" lang="de">
-        <h1>Ourli – unser Leben, organisiert.</h1>
+                    <article id="pantry" class="feature-row reverse tone-green reveal">
+                        <div class="feature-media">
+                            <img src="../assets/img/ourli/pantry.webp" width="720" height="1575" alt="Ourli pantry with storage filters and a list of items that expire soon" loading="lazy" decoding="async">
+                        </div>
+                        <div class="feature-text">
+                            <span class="eyebrow"><span class="dot"></span>Pantry</span>
+                            <h3>A pantry that reminds you.</h3>
+                            <p>Use food before it expires. Ourli keeps track of what's in your fridge, freezer, pantry and spice rack.</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Scan a barcode to add products in seconds, with optional lookup via Open Food Facts</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Scan the best-before date with your camera instead of typing it</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Expiry badges and alerts before food goes to waste</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Used something up? Put it back on the shopping list with one tap</li>
+                            </ul>
+                        </div>
+                    </article>
 
-        <p>Ourli bringt deinen Haushalt an einem gemeinsamen, privaten Ort zusammen: Einkaufslisten, Vorrat, Aufgaben und ein Familienkalender, in Echtzeit synchronisiert mit allen, mit denen du zusammenlebst. Alles, was du hinzufügst, wird auf deinem Handy verschlüsselt, bevor es synchronisiert wird. So können nur du und die Mitglieder deines Haushalts es lesen. Nicht einmal wir.</p>
+                    <article id="tasks" class="feature-row tone-lavender reveal">
+                        <div class="feature-media">
+                            <img src="../assets/img/ourli/tasks.webp" width="720" height="1575" alt="Ourli task list with today's priorities, each assigned to a family member" loading="lazy" decoding="async">
+                        </div>
+                        <div class="feature-text">
+                            <span class="eyebrow"><span class="dot"></span>Chores &amp; tasks</span>
+                            <h3>Chores, shared fairly.</h3>
+                            <p>Assign, repeat and check off household tasks, so nobody has to keep it all in their head.</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Due dates, times and priorities</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Daily, weekly or monthly recurring chores</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Assign tasks to family members and see what's yours</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Overdue, today and this week at a glance</li>
+                            </ul>
+                        </div>
+                    </article>
 
-        <ul>
-            <li>Gemeinsame Einkaufslisten mit schneller Eingabe</li>
-            <li>Ein Vorrat mit Barcode- und MHD-Scanner und Ablaufwarnungen</li>
-            <li>Wiederkehrende Aufgaben, die ihr euch gegenseitig zuweisen könnt</li>
-            <li>Ein Familienkalender mit einer Farbe für jedes Mitglied</li>
-            <li>Funktioniert offline, ohne Werbung und ohne Tracking</li>
-        </ul>
+                    <article id="calendar" class="feature-row reverse tone-blue reveal">
+                        <div class="feature-media">
+                            <img src="../assets/img/ourli/calendar.webp" width="720" height="1575" alt="Ourli family calendar month view with a colored dot for each family member" loading="lazy" decoding="async">
+                        </div>
+                        <div class="feature-text">
+                            <span class="eyebrow"><span class="dot"></span>Calendar</span>
+                            <h3>One calendar for the whole family.</h3>
+                            <p>A month view with a color for each family member, so everyone sees at a glance who's doing what.</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Day agenda, all-day and multi-day events</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Add who's involved, a location and a reminder</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Today's events, tasks and expiring food on the home dashboard</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Optional morning summary notification</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
 
-        <p>Für eine Person ist Ourli kostenlos. Um einen Haushalt zu teilen, schließt der Inhaber Ourli Family ab.</p>
+            <!-- Privacy -->
+            <section id="privacy" class="section privacy-band">
+                <div class="container privacy-grid">
+                    <div class="privacy-visual reveal">
+                        <img src="../assets/img/ourli/privacy.webp" width="720" height="1575" alt="Ourli household settings with the member list and the end-to-end encrypted group key" loading="lazy" decoding="async">
+                    </div>
+                    <div class="reveal">
+                        <div class="section-head">
+                            <span class="eyebrow"><span class="dot"></span>Privacy</span>
+                            <h2>Private by design. Not even we can read it.</h2>
+                            <p>Everything you add is encrypted on your phone before it is synced, so only you and the members of your household can read it. We store your household content only in encrypted form.</p>
+                        </div>
+                        <div class="privacy-points">
+                            <div class="privacy-point">
+                                <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+                                <h3>End-to-end encryption</h3>
+                                <p>Names, lists, pantry, tasks and events are encrypted with AES-256-GCM and X25519.</p>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8"/><path d="m16 7 3 3"/><path d="m14 9 2 2"/></svg></span>
+                                <h3>Your keys, your device</h3>
+                                <p>Keys are created on your phone and protected by the Android Keystore. A personal recovery key restores your data on a new phone.</p>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></svg></span>
+                                <h3>Automatic key rotation</h3>
+                                <p>When someone leaves the household, the key is rotated, so they can't read anything new.</p>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5.5A2.5 2.5 0 0 1 5.5 3H7M17 3h1.5A2.5 2.5 0 0 1 21 5.5V7M21 17v1.5a2.5 2.5 0 0 1-2.5 2.5H17M7 21H5.5A2.5 2.5 0 0 1 3 18.5V17"/><path d="M8 8v8M12 8v8M16 8v8"/></svg></span>
+                                <h3>On-device scanning</h3>
+                                <p>Camera images for barcodes, dates and invite codes are processed on your device and never uploaded.</p>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 8 2.5 8h-17S6 15 6 9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span>
+                                <h3>Discreet reminders</h3>
+                                <p>Reminders are created on your device, and their content is hidden on the lock screen.</p>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.9 4.24A9.1 9.1 0 0 1 12 4c7 0 10 8 10 8a13.2 13.2 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.5 13.5 0 0 0 2 12s3 8 10 8a9.7 9.7 0 0 0 5.39-1.61"/><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/><path d="m2 2 20 20"/></svg></span>
+                                <h3>No ads, no tracking</h3>
+                                <p>No ads, no tracking or analytics SDKs, and we never sell your data.</p>
+                            </div>
+                        </div>
+                        <div class="privacy-cta">
+                            <a class="btn btn-light" href="privacy/">
+                                Read the privacy policy
+                                <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-        <ul class="links">
-            <li><a href="help/#de">Hilfe</a></li>
-            <li><a href="privacy/">Datenschutzerklärung</a> (Englisch)</li>
-            <li><a href="terms/#de">Nutzungsbedingungen</a></li>
-            <li><a href="delete-account/#de">Konto löschen</a></li>
-        </ul>
-    </section>
+            <!-- More -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-head center reveal">
+                        <span class="eyebrow"><span class="dot"></span>And more</span>
+                        <h2>Thoughtful details, built in.</h2>
+                    </div>
+                    <div class="mini-grid">
+                        <article class="mini-feature tone-blue reveal">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 2 20 20"/><path d="M5.8 8.2A5 5 0 0 0 7 18h10"/><path d="M21.5 15.6A4 4 0 0 0 18 10h-1.3A7 7 0 0 0 9.7 5.3"/></svg></span>
+                            <div><h3>Works offline</h3><p>Add and check off items without a connection. Ourli syncs your changes as soon as you're back online.</p></div>
+                        </article>
+                        <article class="mini-feature tone-green reveal">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="6" height="6" rx="1"/><rect x="14.5" y="3.5" width="6" height="6" rx="1"/><rect x="3.5" y="14.5" width="6" height="6" rx="1"/><path d="M14.5 14.5h3v3M20.5 14.5v.01M14.5 20.5h.01M17.5 20.5h3v-3"/></svg></span>
+                            <div><h3>Easy to share</h3><p>Invite family or roommates with a QR code or an invite code. Each invite works once and expires after 7 days.</p></div>
+                        </article>
+                        <article class="mini-feature tone-lavender reveal">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span>
+                            <div><h3>App lock</h3><p>Optional app lock with fingerprint, face or PIN, which also hides Ourli from screenshots.</p></div>
+                        </article>
+                        <article class="mini-feature tone-peach reveal">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
+                            <div><h3>Your data, your call</h3><p>Export a decrypted copy of your data or delete your account at any time.</p></div>
+                        </article>
+                        <article class="mini-feature tone-green reveal">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18.5 14.2A6.5 6.5 0 0 1 21.5 20"/></svg></span>
+                            <div><h3>For every household</h3><p>For singles, couples, roommates and families, with up to 8 members per household.</p></div>
+                        </article>
+                        <article class="mini-feature tone-blue reveal">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></span>
+                            <div><h3>English &amp; German</h3><p>Available in English and German, with light and dark themes.</p></div>
+                        </article>
+                    </div>
+                </div>
+            </section>
 
-    <footer>
-        HBL Software · Jonas Habel · <a href="mailto:support@hblsoftware.com">support@hblsoftware.com</a>
+            <!-- Pricing -->
+            <section id="pricing" class="section section-alt">
+                <div class="container">
+                    <div class="section-head center reveal">
+                        <span class="eyebrow"><span class="dot"></span>Pricing</span>
+                        <h2>Free for you. Fair for families.</h2>
+                        <p>Every organizing feature is free for one person. To share your household, the owner subscribes to Ourli Family.</p>
+                    </div>
+                    <div class="pricing">
+                        <article class="price-card reveal">
+                            <h3>Ourli</h3>
+                            <p class="price">Free</p>
+                            <p class="price-sub">For one person</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Every organizing feature included</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Shopping lists, pantry, chores &amp; calendar</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>End-to-end encryption</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Works offline</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No ads</li>
+                            </ul>
+                        </article>
+                        <article class="price-card featured reveal">
+                            <span class="price-flag">For households</span>
+                            <h3>Ourli Family</h3>
+                            <p class="price">One plan</p>
+                            <p class="price-sub">Covers the whole household</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Share your household with 2 to 8 members</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Priced by household size</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pay monthly, or annually and save 20%</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Only the owner subscribes</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Billed via Google Play, cancel anytime</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <p class="price-note">Ourli Family renews automatically until you cancel it in Google Play. The current price is shown in the app before you buy. See the <a href="terms/">Terms of Use</a> for details.</p>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section id="faq" class="section">
+                <div class="container">
+                    <div class="section-head center reveal">
+                        <span class="eyebrow"><span class="dot"></span>FAQ</span>
+                        <h2>Questions, answered.</h2>
+                    </div>
+                    <div class="faq reveal">
+                        <details>
+                            <summary>Can you really not read my household data?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>Yes. Pantry items, shopping lists, tasks, calendar events and household names are encrypted on your phone before they are uploaded, with keys that only you and your household members hold. We store them only in encrypted form.</p>
+                                <p>To sync, our server does see some technical metadata, such as your account email, your household memberships and timestamps. The <a href="privacy/">Privacy Policy</a> lists exactly what.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>What happens when I get a new phone?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>Sign in on the new phone and enter your recovery key, which unlocks your household content. We never store your recovery key, so keep it somewhere safe. If you lose it while you're still signed in on a device, you can generate a new one under <strong>Settings → Recovery key</strong>.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Does Ourli work without an internet connection?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>Yes. You can add, edit and check off items offline. Ourli saves your changes on your device and syncs them as soon as you're back online.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>How do I invite my family or roommates?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>As the household owner, open <strong>Settings → Invite member</strong> and show the QR code or share the invite code. Each invite works once and expires after 7 days. Sharing a household requires an Ourli Family subscription.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>How do I cancel Ourli Family?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>In Google Play under <em>Payments &amp; subscriptions → Subscriptions</em>. Your subscription stays active until the end of the current billing period. Deleting the app or your account doesn't cancel it.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Which devices does Ourli support?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>Ourli is built for Android phones and available in English and German.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Launch CTA -->
+            <section class="section-tight">
+                <div class="container">
+                    <div class="cta cta-ourli reveal">
+                        <div>
+                            <span class="eyebrow"><span class="dot"></span>Coming soon</span>
+                            <h2>Bring your household together.</h2>
+                            <p>Ourli is coming soon to Google Play. Want to know the moment it's available? Send us a quick note and we'll let you know.</p>
+                        </div>
+                        <div class="cta-actions">
+                            <a class="btn btn-light btn-lg" href="mailto:support@hblsoftware.com?subject=Notify%20me%20when%20Ourli%20launches">
+                                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 8 2.5 8h-17S6 15 6 9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
+                                Notify me at launch
+                            </a>
+                            <small>Free for one person. No ads, no tracking.</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Support -->
+            <section id="support" class="section">
+                <div class="container">
+                    <div class="section-head center reveal">
+                        <span class="eyebrow"><span class="dot"></span>Support</span>
+                        <h2>Help, privacy and legal.</h2>
+                        <p>Everything you need to know about using Ourli and how we handle your data.</p>
+                    </div>
+                    <div class="link-cards">
+                        <a class="link-card tone-green reveal" href="help/">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.3-2.5 3.6"/><path d="M12 17.5h.01"/></svg></span>
+                            <strong>Help <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></strong>
+                            <span>Sign-in, recovery key, sharing, subscriptions and reminders.</span>
+                        </a>
+                        <a class="link-card tone-blue reveal" href="privacy/">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 8 7.5 9 4.3-1 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                            <strong>Privacy Policy <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></strong>
+                            <span>Which data we can see, why, and who processes it.</span>
+                        </a>
+                        <a class="link-card tone-lavender reveal" href="terms/">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg></span>
+                            <strong>Terms of Use <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></strong>
+                            <span>The rules for using Ourli and Ourli Family.</span>
+                        </a>
+                        <a class="link-card tone-peach reveal" href="delete-account/">
+                            <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 12.5A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.5L18 7"/><path d="M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7"/></svg></span>
+                            <strong>Delete your account <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></strong>
+                            <span>How to delete your account and which data is deleted or kept.</span>
+                        </a>
+                    </div>
+                    <p class="support-line">Still have questions? Email <a href="mailto:support@hblsoftware.com?subject=Ourli%20support">support@hblsoftware.com</a>.</p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Deutsch -->
+        <section id="de" lang="de" class="section section-alt">
+            <div class="container de-block">
+                <span class="eyebrow"><span class="dot"></span>Deutsch</span>
+                <h2>Ourli – unser Leben, organisiert.</h2>
+
+                <p>Ourli bringt deinen Haushalt an einem gemeinsamen, privaten Ort zusammen: Einkaufslisten, Vorrat, Aufgaben und ein Familienkalender, in Echtzeit synchronisiert mit allen, mit denen du zusammenlebst. Alles, was du hinzufügst, wird auf deinem Handy verschlüsselt, bevor es synchronisiert wird. So können nur du und die Mitglieder deines Haushalts es lesen. Nicht einmal wir.</p>
+
+                <ul class="check-list">
+                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Gemeinsame Einkaufslisten mit schneller Eingabe</li>
+                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ein Vorrat mit Barcode- und MHD-Scanner und Ablaufwarnungen</li>
+                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wiederkehrende Aufgaben, die ihr euch gegenseitig zuweisen könnt</li>
+                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ein Familienkalender mit einer Farbe für jedes Mitglied</li>
+                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Funktioniert offline, ohne Werbung und ohne Tracking</li>
+                </ul>
+
+                <p>Für eine Person ist Ourli kostenlos. Um einen Haushalt zu teilen, schließt der Inhaber Ourli Family ab.</p>
+
+                <ul class="chip-links">
+                    <li><a href="help/#de">Hilfe</a></li>
+                    <li><a href="privacy/">Datenschutzerklärung</a> (Englisch)</li>
+                    <li><a href="terms/#de">Nutzungsbedingungen</a></li>
+                    <li><a href="delete-account/#de">Konto löschen</a></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="../" aria-label="HBL Software home">
+                        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="m-bg" width="64" height="64" rx="15"/><rect class="m-fg" x="15" y="15" width="14" height="14" rx="4"/><circle class="m-dot" cx="42" cy="22" r="7"/><rect class="m-fg" x="15" y="35" width="14" height="14" rx="4"/><rect class="m-fg" x="35" y="35" width="14" height="14" rx="4"/></svg>
+                        <span class="brand-text"><strong>HBL</strong> Software</span>
+                    </a>
+                    <p>Calm, private apps for everyday life.</p>
+                </div>
+                <nav class="footer-col" aria-labelledby="f-apps">
+                    <h2 id="f-apps">Apps</h2>
+                    <ul>
+                        <li><a href="./">Ourli</a></li>
+                        <li><a href="help/">Ourli Help</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-labelledby="f-legal">
+                    <h2 id="f-legal">Ourli legal</h2>
+                    <ul>
+                        <li><a href="privacy/">Privacy Policy</a></li>
+                        <li><a href="terms/">Terms of Use</a></li>
+                        <li><a href="delete-account/">Delete account</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-labelledby="f-company">
+                    <h2 id="f-company">Company</h2>
+                    <ul>
+                        <li><a href="../#about">About</a></li>
+                        <li><a href="../#principles">Principles</a></li>
+                        <li><a href="mailto:support@hblsoftware.com">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 HBL Software · Jonas Habel</span>
+                <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 8 7.5 9 4.3-1 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg>This website uses no cookies and no tracking.</span>
+            </div>
+        </div>
     </footer>
 
 </body>

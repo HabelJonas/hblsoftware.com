@@ -2,16 +2,61 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Page not found · HBL Software</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/site.css">
+    <script>document.documentElement.classList.add("js")</script>
+    <script src="/assets/site.js" defer></script>
 </head>
 <body>
 
-    <p class="site"><a href="/">HBL Software</a></p>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <h1>Page not found</h1>
-    <p>This page doesn't exist. Go to the <a href="/">start page</a> or the <a href="/ourli/help/">Ourli help</a>.</p>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/" aria-label="HBL Software home">
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="m-bg" width="64" height="64" rx="15"/><rect class="m-fg" x="15" y="15" width="14" height="14" rx="4"/><circle class="m-dot" cx="42" cy="22" r="7"/><rect class="m-fg" x="15" y="35" width="14" height="14" rx="4"/><rect class="m-fg" x="35" y="35" width="14" height="14" rx="4"/></svg>
+                <span class="brand-text"><strong>HBL</strong> Software</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <svg class="i i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <svg class="i i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+            <nav id="site-nav" class="nav" aria-label="Main">
+                <a href="/#apps">Apps</a>
+                <a href="/ourli/">Ourli</a>
+                <a href="/ourli/help/">Help</a>
+                <a class="btn btn-primary btn-sm" href="/#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="hero not-found">
+        <div class="container">
+            <span class="code grad-text">404</span>
+            <h1>Page not found</h1>
+            <p>This page doesn't exist. Go to the start page or the Ourli help.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary btn-lg" href="/">Start page</a>
+                <a class="btn btn-secondary btn-lg" href="/ourli/help/">Ourli help</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>© 2026 HBL Software · Jonas Habel</span>
+                <span><a href="/ourli/privacy/">Ourli Privacy Policy</a> · <a href="/ourli/terms/">Terms of Use</a></span>
+            </div>
+        </div>
+    </footer>
 
 </body>
 </html>
