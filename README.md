@@ -37,9 +37,8 @@ policy (section 14) relies on. Keep it that way.
 
 ## Ourli on Google Play
 
-While Ourli is not yet public, the pages show a "Coming soon to Google Play" badge and a "Notify me"
-email link. Once the listing is live, replace the badge in `index.html` and `ourli/index.html` with the
-"Get it on Google Play" link that sits in an HTML comment right below it.
+Ourli is live on Google Play, so its pages link to
+https://play.google.com/store/apps/details?id=com.hblsoftware.ourli.
 
 ## DueCue
 
