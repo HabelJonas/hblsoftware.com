@@ -2,7 +2,7 @@
    HBL Software — site stylesheet
    Plain CSS, no build step. Sections:
    1. Font & tokens   2. Base   3. Layout & header   4. Buttons & badges
-   5. Home page       6. Ourli page   7. Shared blocks (FAQ, CTA, footer)
+   5. Home page       6. Ourli page   6b. DueCue page   7. Shared blocks (FAQ, CTA, footer)
    8. Documents (help, privacy, terms, delete account)   9. Motion & responsive
    ========================================================================== */
 
@@ -46,6 +46,13 @@
     --ourli-ink: #005143;
     --ourli-mint: #80d6c0;
     --ourli-soft: #e3f3ec;
+
+    /* DueCue brand (from the app's design tokens, design/duecue/DESIGN.md) */
+    --duecue: #4648d4;
+    --duecue-ink: #3a3cc0;
+    --duecue-glow: #a5a7ff;
+    --duecue-mint: #45dfa4;
+    --duecue-soft: #eceeff;
 
     /* Ourli domain accents */
     --tone-green: #1f7f6a;
@@ -99,6 +106,9 @@
 
         --ourli-ink: #80d6c0;
         --ourli-soft: #11302a;
+
+        --duecue-ink: #c0c1ff;
+        --duecue-soft: #1d1f45;
 
         --tone-green: #80d6c0;
         --tone-green-soft: #11302a;
@@ -579,6 +589,7 @@ a.store-badge:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -10px
     width: 100%; height: 34%;
     fill: rgba(255, 255, 255, .06);
 }
+.app-showcase + .app-showcase { margin-top: 24px; }
 .app-showcase-body { padding: clamp(28px, 5.5vw, 68px); align-self: center; }
 .app-id { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; }
 .app-id img { width: 64px; height: 64px; border-radius: 17px; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .45); }
@@ -949,6 +960,91 @@ a.store-badge:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -10px
 .chip-links a:hover { border-color: var(--muted); }
 .chip-links li { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 14px; }
 
+/* 6b. DueCue page ---------------------------------------------------------- */
+
+/* The DueCue page reuses the product-page layout above (ourli-hero, privacy-band, …) and only
+   swaps the colors to DueCue's indigo and mint, scoped to <body class="duecue">. */
+.pill .pill-tag.duecue-tag { background: var(--duecue-soft); color: var(--duecue-ink); }
+
+.app-showcase.duecue-showcase {
+    background:
+        radial-gradient(60% 70% at 85% 10%, rgba(69, 223, 164, .2), transparent 70%),
+        radial-gradient(50% 60% at 10% 100%, rgba(165, 167, 255, .3), transparent 70%),
+        linear-gradient(150deg, #5b5ef0 0%, #4143c9 48%, #24277f 100%);
+    color: #e2e3ff;
+}
+.duecue-showcase .app-id small,
+.duecue-showcase .app-links a { color: #c3c4ff; }
+.duecue-showcase .app-links a:hover { color: #ffffff; }
+.duecue-showcase p { color: #dcdcff; }
+.duecue-showcase .tag-list li { color: #f0f0ff; }
+.duecue-showcase .tag-list .i,
+.duecue .store-badge .i-fill,
+.duecue-showcase .store-badge .i-fill { color: var(--duecue-mint); }
+.duecue-showcase .btn-light,
+.duecue .btn-light { color: #1f1d7a; }
+
+.duecue .ourli-hero {
+    background:
+        radial-gradient(50% 60% at 80% 20%, rgba(69, 223, 164, .22), transparent 70%),
+        radial-gradient(45% 55% at 5% 95%, rgba(165, 167, 255, .35), transparent 70%),
+        linear-gradient(160deg, #5b5ef0 0%, #4143c9 50%, #24277f 100%);
+    color: #e2e3ff;
+}
+.duecue .ourli-hero h1 em { color: #8ff0c6; }
+.duecue .ourli-hero .lead { color: #dcdcff; }
+.duecue .ourli-hero .hero-meta { color: #c3c4ff; }
+.duecue .ourli-hero .hero-meta .i { color: #8ff0c6; }
+.duecue .e2ee-badge { border-color: rgba(143, 240, 198, .45); color: #a8f5d4; }
+.duecue .mini-card .mc-label { color: var(--duecue); }
+.duecue .mc-icon {
+    display: grid;
+    place-items: center;
+    width: 42px; height: 42px;
+    flex: none;
+    border-radius: 12px;
+    background: #eceeff;
+    color: #4648d4;
+}
+.duecue .mc-icon .i { width: 20px; height: 20px; }
+.duecue .mini-card.mc-row { display: flex; align-items: center; gap: 12px; }
+.duecue .mini-card .mc-amount { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; }
+.duecue .mini-card .mc-amount small { display: inline; font-size: 13px; }
+
+.duecue .privacy-band {
+    background:
+        radial-gradient(45% 60% at 15% 30%, rgba(165, 167, 255, .2), transparent 70%),
+        linear-gradient(170deg, #17194a 0%, #0e0f30 100%);
+    color: #d3d4f5;
+}
+.duecue .privacy-band .eyebrow { color: #8ff0c6; }
+.duecue .privacy-band .section-head p { color: #c0c2ea; }
+.duecue .privacy-visual::before { background: radial-gradient(closest-side, rgba(165, 167, 255, .38), transparent); }
+.duecue .privacy-point .icon-tile { background: rgba(165, 167, 255, .12); color: #c0c1ff; border-color: rgba(165, 167, 255, .28); }
+.duecue .privacy-point p { color: #b9bbe4; }
+
+.duecue .price-card.featured {
+    border-color: var(--duecue);
+    box-shadow: 0 30px 60px -30px color-mix(in srgb, var(--duecue) 60%, transparent);
+}
+.duecue .price-flag { background: var(--duecue); }
+.duecue .contact { border-left-color: var(--duecue); }
+@media (prefers-color-scheme: dark) {
+    .duecue .price-card.featured { border-color: var(--duecue-glow); }
+    .duecue .contact { border-left-color: var(--duecue-glow); }
+}
+
+.duecue .cta.cta-ourli {
+    background:
+        radial-gradient(50% 90% at 100% 0%, rgba(69, 223, 164, .25), transparent 70%),
+        linear-gradient(150deg, #5b5ef0 0%, #4143c9 50%, #24277f 100%);
+    color: #dcdcff;
+}
+.duecue .cta.cta-ourli .eyebrow { color: #8ff0c6; }
+.duecue .cta.cta-ourli .cta-actions small { color: #c3c4ff; }
+
+.link-cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
 /* 7. Shared blocks -------------------------------------------------------- */
 
 .faq { max-width: 820px; margin-inline: auto; border-top: 1px solid var(--line); }
@@ -1160,7 +1256,7 @@ a.store-badge:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -10px
 
 @media (max-width: 1080px) {
     .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .link-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .link-cards, .link-cards.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -1227,6 +1323,7 @@ a.store-badge:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -10px
     body { font-size: 16px; }
     .card-grid,
     .link-cards,
+    .link-cards.three,
     .mini-grid,
     .privacy-points { grid-template-columns: minmax(0, 1fr); }
     .highlights { gap: 10px; }
@@ -1245,6 +1342,11 @@ a.store-badge:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -10px
     .mc-date span { font-size: 17px; }
     .mini-card.mc-pantry { left: 0; }
     .mini-card.mc-event { right: 0; }
+    .duecue .mini-card.mc-pantry { top: 40%; }
+    .duecue .mini-card.mc-event { top: 70%; }
+    .duecue .mc-icon { width: 32px; height: 32px; border-radius: 9px; }
+    .duecue .mc-icon .i { width: 16px; height: 16px; }
+    .duecue .mini-card .mc-amount { font-size: 18px; }
     .brand-group .brand-text { display: none; }
     .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .faq summary { font-size: 17px; }

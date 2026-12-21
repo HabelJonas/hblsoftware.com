@@ -11,6 +11,8 @@ Plain HTML with one shared stylesheet (`assets/site.css`) and a tiny script (`as
 | `/ourli/privacy/` | Privacy policy (linked from the app and Play Console) |
 | `/ourli/terms/` | Terms of use (linked from the app) |
 | `/ourli/delete-account/` | Account deletion instructions (Play Console data deletion URL) |
+| `/duecue/` | DueCue product page (English, with a German summary at `#de`) |
+| `/duecue/privacy/` | DueCue privacy policy (for the app's Settings link and Play Console) |
 
 Pages that the app links to must keep their paths (and the `#en` / `#de` anchors).
 
@@ -23,7 +25,8 @@ assets/
 ├── fonts/manrope.woff2 Manrope, self-hosted (SIL OFL 1.1) so no visitor data goes to a font CDN
 └── img/
     ├── favicon.svg, apple-touch-icon.png, og-hbl.png   HBL Software mark and social preview
-    └── ourli/          App icon, phone mockups (from the Play Store screenshots), social preview
+    ├── ourli/          App icon, phone mockups (from the Play Store screenshots), social preview
+    └── duecue/         App icon, phone mockups (dark-mode emulator screenshots), social preview
 404.html                Uses absolute paths, because GitHub Pages serves it for any missing URL
 robots.txt, sitemap.xml, favicon.ico
 ```
@@ -37,6 +40,14 @@ policy (section 14) relies on. Keep it that way.
 While Ourli is not yet public, the pages show a "Coming soon to Google Play" badge and a "Notify me"
 email link. Once the listing is live, replace the badge in `index.html` and `ourli/index.html` with the
 "Get it on Google Play" link that sits in an HTML comment right below it.
+
+## DueCue
+
+DueCue is live on Google Play, so its pages link to
+https://play.google.com/store/apps/details?id=com.hblsoftware.duecue. The DueCue page reuses the
+product-page layout of the Ourli page; `body.duecue` swaps the colors to DueCue's indigo (see
+"6b. DueCue page" in `site.css`). The phone mockups are real screenshots of the debug build with
+made-up demo data and the debug Premium override, framed like the Ourli mockups.
 
 ## Preview locally
 
