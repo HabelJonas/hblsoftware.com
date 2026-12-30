@@ -1,6 +1,17 @@
-// HBL Software: mobile navigation and scroll reveal. No cookies, no storage, no tracking.
+// HBL Software: mobile navigation, old #de links and scroll reveal. No cookies, no storage, no tracking.
 (function () {
     "use strict";
+
+    // The German texts used to be at #de on the English pages. That id is now on the link to the German page.
+    var german = document.querySelector(".lang a#de");
+    if (german && location.hash === "#de") {
+        location.replace(german.href);
+        return;
+    }
+
+    var isGerman = document.documentElement.lang === "de";
+    var openLabel = isGerman ? "Menü öffnen" : "Open menu";
+    var closeLabel = isGerman ? "Menü schließen" : "Close menu";
 
     var header = document.querySelector(".site-header");
     var toggle = document.querySelector(".nav-toggle");
@@ -10,7 +21,7 @@
         var setOpen = function (open) {
             header.classList.toggle("nav-open", open);
             toggle.setAttribute("aria-expanded", String(open));
-            toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+            toggle.setAttribute("aria-label", open ? closeLabel : openLabel);
         };
         toggle.addEventListener("click", function () {
             setOpen(!header.classList.contains("nav-open"));
@@ -27,7 +38,7 @@
         document.addEventListener("click", function (e) {
             if (!header.contains(e.target)) setOpen(false);
         });
-        var wide = window.matchMedia("(min-width: 861px)");
+        var wide = window.matchMedia("(min-width: 981px)");
         var onWide = function (e) { if (e.matches) setOpen(false); };
         if (wide.addEventListener) wide.addEventListener("change", onWide);
     }

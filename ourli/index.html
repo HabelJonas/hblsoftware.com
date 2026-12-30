@@ -6,6 +6,9 @@
     <title>Ourli · Groceries, pantry, chores and family calendar, end-to-end encrypted</title>
     <meta name="description" content="Ourli: groceries, pantry, chores and family calendar in one end-to-end encrypted app.">
     <link rel="canonical" href="https://hblsoftware.com/ourli/">
+    <link rel="alternate" hreflang="en" href="https://hblsoftware.com/ourli/">
+    <link rel="alternate" hreflang="de" href="https://hblsoftware.com/de/ourli/">
+    <link rel="alternate" hreflang="x-default" href="https://hblsoftware.com/ourli/">
     <meta name="theme-color" content="#006857">
     <link rel="icon" href="../assets/img/ourli/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../assets/img/ourli/apple-touch-icon.png">
@@ -64,8 +67,11 @@
                 <a href="#pricing">Pricing</a>
                 <a href="#faq">FAQ</a>
                 <a href="help/">Help</a>
-                <a href="#de" lang="de">Deutsch</a>
                 <a class="btn btn-primary btn-sm" href="mailto:support@hblsoftware.com?subject=Ourli">Contact</a>
+            </nav>
+            <nav class="lang" aria-label="Language">
+                <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+                <a id="de" href="../de/ourli/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
             </nav>
         </div>
     </header>
@@ -122,7 +128,7 @@
             </section>
 
             <div class="container">
-                <nav class="highlights" aria-label="Features">
+                <nav class="highlights five" aria-label="Features">
                     <a class="highlight tone-peach" href="#shopping">
                         <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.6l2.4 11.6a1.6 1.6 0 0 0 1.6 1.3h8.5a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span>
                         <span><strong>Shopping lists</strong><small>Shared in real time</small></span>
@@ -138,6 +144,10 @@
                     <a class="highlight tone-blue" href="#calendar">
                         <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span>
                         <span><strong>Family calendar</strong><small>A color for everyone</small></span>
+                    </a>
+                    <a class="highlight tone-peach" href="#expenses">
+                        <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H18v3"/><path d="M3 7.5V17a2.5 2.5 0 0 0 2.5 2.5H20.5V8H5.5"/><path d="M16.5 13.8h.01"/></svg></span>
+                        <span><strong>Expenses</strong><small>What your family spends</small></span>
                     </a>
                 </nav>
             </div>
@@ -218,6 +228,36 @@
                             </ul>
                         </div>
                     </article>
+
+                    <article id="expenses" class="feature-row tone-peach reveal">
+                        <div class="feature-media expense-media" role="img" aria-label="Illustration: a new expense of €84.60 for the weekly groceries, paid by Anna, above a list with the electricity bill, school shoes and movie tickets.">
+                            <div class="expense-card">
+                                <span class="mc-label">New expense</span>
+                                <strong class="expense-total">€84.60</strong>
+                                <small>Weekly groceries · paid by Anna</small>
+                            </div>
+                            <div class="expense-card">
+                                <span class="mc-label">This month</span>
+                                <ul>
+                                    <li><span class="avatar tone-blue">B</span>Electricity bill<b>€62.00</b></li>
+                                    <li><span class="avatar tone-green">A</span>School shoes<b>€39.95</b></li>
+                                    <li><span class="avatar tone-blue">B</span>Movie tickets<b>€36.00</b></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="feature-text">
+                            <span class="eyebrow"><span class="dot"></span>Expenses</span>
+                            <h3>Your family's spending, all in one place.</h3>
+                            <p>Groceries, bills, new shoes for the kids: log what you spend, and everyone in your household is on the same page.</p>
+                            <ul class="check-list">
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Log expenses with amount, date and category</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>See who paid for what, and when</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Synced in real time with everyone in your household</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Handy extra: split a cost, and Ourli does the math</li>
+                            </ul>
+                            <p class="feature-note">Included in <a href="#pricing">Ourli Family</a>. Amounts and titles are end-to-end encrypted, just like the rest of your household.</p>
+                        </div>
+                    </article>
                 </div>
             </section>
 
@@ -237,7 +277,7 @@
                             <div class="privacy-point">
                                 <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
                                 <h3>End-to-end encryption</h3>
-                                <p>Names, lists, pantry, tasks and events are encrypted with AES-256-GCM and X25519.</p>
+                                <p>Names, lists, pantry, tasks, events and expenses are encrypted with AES-256-GCM and X25519.</p>
                             </div>
                             <div class="privacy-point">
                                 <span class="icon-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8"/><path d="m16 7 3 3"/><path d="m14 9 2 2"/></svg></span>
@@ -317,7 +357,7 @@
                     <div class="section-head center reveal">
                         <span class="eyebrow"><span class="dot"></span>Pricing</span>
                         <h2>Free for you. Fair for families.</h2>
-                        <p>Every organizing feature is free for one person. To share your household, the owner subscribes to Ourli Family.</p>
+                        <p>Lists, pantry, chores and calendar are free for one person. To share your household and track expenses, the owner subscribes to Ourli Family.</p>
                     </div>
                     <div class="pricing">
                         <article class="price-card reveal">
@@ -325,7 +365,6 @@
                             <p class="price">Free</p>
                             <p class="price-sub">For one person</p>
                             <ul class="check-list">
-                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Every organizing feature included</li>
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Shopping lists, pantry, chores &amp; calendar</li>
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>End-to-end encryption</li>
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Works offline</li>
@@ -339,6 +378,7 @@
                             <p class="price-sub">Covers the whole household</p>
                             <ul class="check-list">
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Share your household with 2 to 8 members</li>
+                                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Expenses: keep track of your family's spending</li>
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Priced by household size</li>
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pay monthly, or annually and save 20%</li>
                                 <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Only the owner subscribes</li>
@@ -361,7 +401,7 @@
                         <details>
                             <summary>Can you really not read my household data?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
                             <div class="answer">
-                                <p>Yes. Pantry items, shopping lists, tasks, calendar events and household names are encrypted on your phone before they are uploaded, with keys that only you and your household members hold. We store them only in encrypted form.</p>
+                                <p>Yes. Pantry items, shopping lists, tasks, calendar events, expenses and household names are encrypted on your phone before they are uploaded, with keys that only you and your household members hold. We store them only in encrypted form.</p>
                                 <p>To sync, our server does see some technical metadata, such as your account email, your household memberships and timestamps. The <a href="privacy/">Privacy Policy</a> lists exactly what.</p>
                             </div>
                         </details>
@@ -381,6 +421,13 @@
                             <summary>How do I invite my family or roommates?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
                             <div class="answer">
                                 <p>As the household owner, open <strong>Settings → Invite member</strong> and show the QR code or share the invite code. Each invite works once and expires after 7 days. Sharing a household requires an Ourli Family subscription.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>What do I need Ourli Family for?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+                            <div class="answer">
+                                <p>For two things: sharing your household with others and tracking expenses. Everything else is free for one person. If you use Ourli on your own and want to track expenses, the smallest plan, for 2 members, is all you need.</p>
+                                <p>If your plan ends, you can still view and export your expenses. You just can't add or edit any until you renew.</p>
                             </div>
                         </details>
                         <details>
@@ -454,34 +501,6 @@
             </section>
 
         </div>
-
-        <!-- Deutsch -->
-        <section id="de" lang="de" class="section section-alt">
-            <div class="container de-block">
-                <span class="eyebrow"><span class="dot"></span>Deutsch</span>
-                <h2>Ourli – unser Leben, organisiert.</h2>
-
-                <p>Ourli bringt deinen Haushalt an einem gemeinsamen, privaten Ort zusammen: Einkaufslisten, Vorrat, Aufgaben und ein Familienkalender, in Echtzeit synchronisiert mit allen, mit denen du zusammenlebst. Alles, was du hinzufügst, wird auf deinem Handy verschlüsselt, bevor es synchronisiert wird. So können nur du und die Mitglieder deines Haushalts es lesen. Nicht einmal wir.</p>
-
-                <ul class="check-list">
-                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Gemeinsame Einkaufslisten mit schneller Eingabe</li>
-                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ein Vorrat mit Barcode- und MHD-Scanner und Ablaufwarnungen</li>
-                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wiederkehrende Aufgaben, die ihr euch gegenseitig zuweisen könnt</li>
-                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ein Familienkalender mit einer Farbe für jedes Mitglied</li>
-                    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Funktioniert offline, ohne Werbung und ohne Tracking</li>
-                </ul>
-
-                <p>Für eine Person ist Ourli kostenlos. Um einen Haushalt zu teilen, schließt der Inhaber Ourli Family ab.</p>
-
-                <ul class="chip-links">
-                    <li><a href="https://play.google.com/store/apps/details?id=com.hblsoftware.ourli">Bei Google Play laden</a></li>
-                    <li><a href="help/#de">Hilfe</a></li>
-                    <li><a href="privacy/">Datenschutzerklärung</a> (Englisch)</li>
-                    <li><a href="terms/#de">Nutzungsbedingungen</a></li>
-                    <li><a href="delete-account/#de">Konto löschen</a></li>
-                </ul>
-            </div>
-        </section>
 
     </main>
 

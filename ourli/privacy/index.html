@@ -6,6 +6,9 @@
     <title>Ourli Privacy Policy</title>
     <meta name="description" content="How Ourli handles your data: end-to-end encryption, what our server can see, service providers and your rights.">
     <link rel="canonical" href="https://hblsoftware.com/ourli/privacy/">
+    <link rel="alternate" hreflang="en" href="https://hblsoftware.com/ourli/privacy/">
+    <link rel="alternate" hreflang="de" href="https://hblsoftware.com/de/ourli/privacy/">
+    <link rel="alternate" hreflang="x-default" href="https://hblsoftware.com/ourli/privacy/">
     <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../../assets/img/ourli/icon.svg" type="image/svg+xml">
@@ -40,6 +43,10 @@
                 <a href="../terms/">Terms</a>
                 <a class="btn btn-primary btn-sm" href="mailto:support@hblsoftware.com?subject=Ourli%20support">Contact</a>
             </nav>
+            <nav class="lang" aria-label="Language">
+                <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+                <a id="de" href="../../de/ourli/privacy/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+            </nav>
         </div>
     </header>
 
@@ -51,7 +58,7 @@
 
     <h1>Privacy Policy for the App Ourli</h1>
 
-    <p>The protection of your personal data is a top priority for us. Ourli is a household organizer that lets you share a pantry, shopping lists, tasks and a calendar with the members of your household. To sync this data between devices and members, Ourli uses an account and a server. All household content is <strong>end-to-end encrypted</strong> on your device with keys that only you and the members of your household hold. We store it only in encrypted form and <strong>cannot read it</strong>. This policy explains which data we can see and why.</p>
+    <p>The protection of your personal data is a top priority for us. Ourli is a household organizer that lets you share a pantry, shopping lists, tasks, a calendar and expenses with the members of your household. To sync this data between devices and members, Ourli uses an account and a server. All household content is <strong>end-to-end encrypted</strong> on your device with keys that only you and the members of your household hold. We store it only in encrypted form and <strong>cannot read it</strong>. This policy explains which data we can see and why.</p>
 
     <div class="contact">
         <strong>Data Controller:</strong><br>
@@ -71,7 +78,7 @@
     <p>Your sign-in session is stored on your device, encrypted with a key held by the Android Keystore.</p>
 
     <h2>2. Household Content (End-to-End Encrypted)</h2>
-    <p>Pantry items, shopping lists, tasks, calendar events and household names are encrypted on your device (AES-256-GCM) before they are uploaded. The household key is shared with each member individually, encrypted to that member's public key (X25519). We never receive these keys and therefore cannot decrypt your household content.</p>
+    <p>Pantry items, shopping lists, tasks, calendar events, expenses and household names are encrypted on your device (AES-256-GCM) before they are uploaded. The household key is shared with each member individually, encrypted to that member's public key (X25519). We never receive these keys and therefore cannot decrypt your household content.</p>
     <p>To sync the encrypted records, our server stores technical metadata that is not encrypted: record IDs and record type (e.g. pantry item, task or event), the household a record belongs to, which account created or last changed it, timestamps, the size of the encrypted record, and the key version used.</p>
 
     <h2>3. Encryption Keys and Recovery Key</h2>
@@ -95,7 +102,7 @@
     <p>If you turn on the optional app lock, Ourli asks for your fingerprint, face or device PIN using Android's biometric prompt and hides its content from screenshots and the recent apps view. Biometric data is handled by Android and never accessible to Ourli.</p>
 
     <h2>9. Subscription (Ourli Family)</h2>
-    <p>Ourli is free for one person. To share a household with others, the owner can subscribe to Ourli Family through Google Play Billing. Payment is processed entirely by Google; we do not receive your payment details. The app passes a pseudonymous account identifier (a one-way hash of your user ID) and the household ID to Google Play with the purchase.</p>
+    <p>Ourli is free for one person. To share a household with others or to track expenses, the owner can subscribe to Ourli Family through Google Play Billing. Payment is processed entirely by Google; we do not receive your payment details. The app passes a pseudonymous account identifier (a one-way hash of your user ID) and the household ID to Google Play with the purchase.</p>
     <p>To grant access securely, our server verifies the purchase with Google Play and stores the purchase token, the subscribed product (household size), the subscription state, expiry date and auto-renewal status, linked to the household and the purchasing account. Google Play also notifies our server about renewals and cancellations. Please refer to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for information about how Google handles purchase data.</p>
 
     <h2>10. Contacting Us</h2>
@@ -149,7 +156,7 @@
 
     <p>See also: <a href="../terms/">Terms of Use</a> · <a href="../help/">Help</a></p>
 
-    <p class="doc-updated">Last updated: October 2026</p>
+    <p class="doc-updated">Last updated: December 2026</p>
 
     </article>
     </div>

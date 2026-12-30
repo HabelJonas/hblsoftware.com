@@ -6,28 +6,40 @@ Plain HTML with one shared stylesheet (`assets/site.css`) and a tiny script (`as
 | Path | Page |
 | --- | --- |
 | `/` | Company start page (apps, principles, about, contact) |
-| `/ourli/` | Ourli product page (English, with a German summary at `#de`) |
+| `/ourli/` | Ourli product page |
 | `/ourli/help/` | Help (linked from Settings in the app) |
 | `/ourli/privacy/` | Privacy policy (linked from the app and Play Console) |
 | `/ourli/terms/` | Terms of use (linked from the app) |
 | `/ourli/delete-account/` | Account deletion instructions (Play Console data deletion URL) |
-| `/duecue/` | DueCue product page (English, with a German summary at `#de`) |
+| `/duecue/` | DueCue product page |
 | `/duecue/privacy/` | DueCue privacy policy (for the app's Settings link and Play Console) |
 
-Pages that the app links to must keep their paths (and the `#en` / `#de` anchors).
+Every page also exists in German under `/de/`, e.g. `/de/ourli/help/`.
+
+Pages that the app links to must keep their paths. Old `#de` links still work: `site.js` sends them to the
+German page.
+
+## Languages
+
+The EN/DE switch in the header is a plain link between a page and its counterpart under `/de/`, so the choice
+lives in the URL and nothing is stored. The two trees have the same structure and the same section anchors.
+When you change a text, change it in both. A new page needs a German version, `hreflang` links in both files
+and two entries in `sitemap.xml`. German app labels (e.g. "Einstellungen → Käufe wiederherstellen") match
+`values-de/` in the app repos.
 
 ## Structure
 
 ```
 assets/
 ├── site.css            Design tokens (light + dark), layout, components
-├── site.js             Mobile menu and scroll reveal (no cookies, no storage)
+├── site.js             Mobile menu, old `#de` links, scroll reveal (no cookies, no storage)
 ├── fonts/manrope.woff2 Manrope, self-hosted (SIL OFL 1.1) so no visitor data goes to a font CDN
 └── img/
     ├── favicon.svg, apple-touch-icon.png, og-hbl.png   HBL Software mark and social preview
     ├── ourli/          App icon, phone mockups (from the Play Store screenshots), social preview
     └── duecue/         App icon, phone mockups (dark-mode emulator screenshots), social preview
-404.html                Uses absolute paths, because GitHub Pages serves it for any missing URL
+404.html                Uses absolute paths, because GitHub Pages serves it for any missing URL.
+                        Contains both languages and picks one from the path
 robots.txt, sitemap.xml, favicon.ico
 ```
 

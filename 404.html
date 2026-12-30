@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="bilingual">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,16 +11,23 @@
     <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
     <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/site.css">
-    <script>document.documentElement.classList.add("js")</script>
+    <script>
+        // GitHub Pages serves this one file for every missing URL, so pick the language from the path
+        document.documentElement.classList.add("js");
+        if (/^\/de(\/|$)/.test(location.pathname)) {
+            document.documentElement.lang = "de";
+            document.title = "Seite nicht gefunden · HBL Software";
+        }
+    </script>
     <script src="/assets/site.js" defer></script>
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main"><span lang="en">Skip to content</span><span lang="de">Zum Inhalt springen</span></a>
 
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="/" aria-label="HBL Software home">
+            <a class="brand" href="/" aria-label="HBL Software">
                 <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="m-bg" width="64" height="64" rx="15"/><rect class="m-fg" x="15" y="15" width="14" height="14" rx="4"/><circle class="m-dot" cx="42" cy="22" r="7"/><rect class="m-fg" x="15" y="35" width="14" height="14" rx="4"/><rect class="m-fg" x="35" y="35" width="14" height="14" rx="4"/></svg>
                 <span class="brand-text"><strong>HBL</strong> Software</span>
             </a>
@@ -28,18 +35,23 @@
                 <svg class="i i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                 <svg class="i i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
             </button>
-            <nav id="site-nav" class="nav" aria-label="Main">
-                <a href="/#apps">Apps</a>
-                <a href="/ourli/">Ourli</a>
-                <a href="/duecue/">DueCue</a>
-                <a href="/ourli/help/">Help</a>
-                <a class="btn btn-primary btn-sm" href="/#contact">Contact</a>
+            <nav id="site-nav" class="nav" aria-label="HBL Software">
+                <a lang="en" href="/#apps">Apps</a>
+                <a lang="en" href="/ourli/">Ourli</a>
+                <a lang="en" href="/duecue/">DueCue</a>
+                <a lang="en" href="/ourli/help/">Help</a>
+                <a lang="en" class="btn btn-primary btn-sm" href="/#contact">Contact</a>
+                <a lang="de" href="/de/#apps">Apps</a>
+                <a lang="de" href="/de/ourli/">Ourli</a>
+                <a lang="de" href="/de/duecue/">DueCue</a>
+                <a lang="de" href="/de/ourli/help/">Hilfe</a>
+                <a lang="de" class="btn btn-primary btn-sm" href="/de/#contact">Kontakt</a>
             </nav>
         </div>
     </header>
 
     <main id="main" class="hero not-found">
-        <div class="container">
+        <div class="container" lang="en">
             <span class="code grad-text">404</span>
             <h1>Page not found</h1>
             <p>This page doesn't exist. Go to the start page or the Ourli help.</p>
@@ -48,13 +60,23 @@
                 <a class="btn btn-secondary btn-lg" href="/ourli/help/">Ourli help</a>
             </div>
         </div>
+        <div class="container" lang="de">
+            <span class="code grad-text">404</span>
+            <h1>Seite nicht gefunden</h1>
+            <p>Diese Seite gibt es nicht. Hier geht es zur Startseite oder zur Ourli-Hilfe.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary btn-lg" href="/de/">Startseite</a>
+                <a class="btn btn-secondary btn-lg" href="/de/ourli/help/">Ourli-Hilfe</a>
+            </div>
+        </div>
     </main>
 
     <footer class="site-footer">
         <div class="container">
             <div class="footer-bottom">
                 <span>© 2026 HBL Software · Jonas Habel</span>
-                <span><a href="/ourli/privacy/">Ourli Privacy Policy</a> · <a href="/ourli/terms/">Terms of Use</a> · <a href="/duecue/privacy/">DueCue Privacy Policy</a></span>
+                <span lang="en"><a href="/ourli/privacy/">Ourli Privacy Policy</a> · <a href="/ourli/terms/">Terms of Use</a> · <a href="/duecue/privacy/">DueCue Privacy Policy</a></span>
+                <span lang="de"><a href="/de/ourli/privacy/">Datenschutzerklärung Ourli</a> · <a href="/de/ourli/terms/">Nutzungsbedingungen</a> · <a href="/de/duecue/privacy/">Datenschutzerklärung DueCue</a></span>
             </div>
         </div>
     </footer>
